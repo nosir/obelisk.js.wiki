@@ -37,4 +37,4 @@ Let’s zoom in the cube to take a closer look at it:
 
 Done!
 
-Play with code: http://jsfiddle.net/nosir/ygWEW/
+>Play with code: http://jsfiddle.net/nosir/ygWEW/
