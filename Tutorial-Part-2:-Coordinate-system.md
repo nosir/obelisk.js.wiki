@@ -4,7 +4,7 @@ Coordinate system in traditional 2D stage is defined as below:
 
 ![obelisk](http://nosir.github.io/obelisk.js/tutorials/part_2_11x.gif)
 
-Considering the code in part one, we defined the traditional 2D point like this, the coordinate (200, 200) is where we will put the pixel view object later:
+Considering the code in part one, we defined the traditional 2D point like this, but just remember this object has nothing to do with our pixel object and coordinate, the point (200, 200) is where we put the whole pixel view thing:
 ```
 var point = new obelisk.Point(200, 200);
 ```
