@@ -39,7 +39,7 @@ var pyDms = new obelisk.PyramidDimension(40);
 var py = new Pyramid(pyDms, pyColor); 
 ```
 
-That’s all done, now let’s use 125 cubes to make a 5x5x5 cube block with random colors. Visit play with code below and you will get this:
+That’s all done, now let’s use 125 cubes to make a 5x5x5 cube block with random colors. Visit "Play with code" below and you will get this:
 
 ![obelisk](http://nosir.github.io/obelisk.js/tutorials/part_4_1x.gif)
 
