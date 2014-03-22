@@ -27,6 +27,6 @@ And pass it to render any object like this:
 pixelView.renderObject(cube, p3d);
 ```
 
-Play with code: http://jsfiddle.net/nosir/7efkF/
+>Play with code: http://jsfiddle.net/nosir/7efkF/
 
 
