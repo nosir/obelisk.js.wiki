@@ -1,3 +1,9 @@
+- [[Tutorial Part 1: To build the first cube|Tutorial-Part-1:-To-build-the-first-cube]]
+- [[Tutorial Part 2: Coordinate system|Tutorial-Part-2:-Coordinate-system]]
+- Tutorial Part 3: Primitives
+- [[Tutorial Part 4: Color|Tutorial-Part-4:-Color]]
+- [[Tutorial Part 5: Dimension|Tutorial-Part-5:-Dimension]]
+
 Primitives are basic geometric shapes such as cube, pyramid. Due to the pixel arrangement restriction, we only care about isometric primitives here.
 
 Since now Pixas has a set of 5 primitive shapes, and more isometric primitives will be added into this engine in the future. These primitives are showed as follow:
