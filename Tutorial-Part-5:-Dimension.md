@@ -2,7 +2,7 @@
 - [[Tutorial Part 2: Coordinate system|Tutorial-Part-2:-Coordinate-system]]
 - [[Tutorial Part 3: Primitives|Tutorial-Part-3:-Primitives]]
 - [[Tutorial Part 4: Color|Tutorial-Part-4:-Color]]
-- Tutorial Part 5: Color
+- Tutorial Part 5: Dimension
 
 Actually if you have followed the preceding parts, you might already have the idea about how to define the dimension for primitives.
 
