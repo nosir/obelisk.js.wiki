@@ -1,3 +1,9 @@
+- Tutorial Part 1: To build the first cube
+- [[Tutorial Part 2: Coordinate system|Tutorial-Part-2:-Coordinate-system]]
+- [[Tutorial Part 3: Primitives|Tutorial-Part-3:-Primitives]]
+- [[Tutorial Part 4: Color|Tutorial-Part-4:-Color]]
+- [[Tutorial Part 5: Dimension|Tutorial-Part-5:-Dimension]]
+
 If you have any preceding knowledge about pixel art, to create an isometric pixel cube must be the first thing you would like to see. In this part, you will find how to do that with obelisk.js. Probably you have no idea what does the code mean but no worries, this is just to let you know how easy it could be.
 
 First we create an isometric 3D axis zero point instance
