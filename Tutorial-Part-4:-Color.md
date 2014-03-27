@@ -22,7 +22,7 @@ var sideColor = new obelisk.SideColor(0x666666, 0x33CCCCCC);
 var brick = new obelisk.Brick(brickDms, sideColor);
 ```
 
-The frist parameter represents the border color and the second represents the side color. You can also assign an aRGB color value to parameters if you want to get transparent. In the preceding code, 0×33 indicates the alpha value of the side inner color.
+The first parameter represents the border color and the second represents the side color. You can also assign an aRGB color value to parameters if you want to get transparent. In the preceding code, 0×33 indicates the alpha value of the side inner color.
 
 With the Cube primitive, we set color by assigning an instance of CubeColor to the primitive constructor, like this:
 ```
