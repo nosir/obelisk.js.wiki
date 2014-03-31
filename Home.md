@@ -3,3 +3,4 @@
 - [[Tutorial Part 3: Primitives|Tutorial-Part-3:-Primitives]]
 - [[Tutorial Part 4: Color|Tutorial-Part-4:-Color]]
 - [[Tutorial Part 5: Dimension|Tutorial-Part-5:-Dimension]]
+- [[User-Contributed-Showcase]]
